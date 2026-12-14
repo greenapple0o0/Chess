@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/greeny/Documents/chess_backup/chess-engine/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
